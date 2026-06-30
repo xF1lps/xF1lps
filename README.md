@@ -1,32 +1,20 @@
-👋 Olá, eu sou Philipe Emanuel
+# 👋 Hi, I'm Philipe Emanuel
+💻 Front-End Developer from Brazil 🇧🇷
+I build modern, responsive, and high-converting landing pages using HTML, CSS, and JavaScript.
 
-💻 Front-End Developer
+## 🚀 Tech Stack
+- HTML5
+- CSS3
+- JavaScript
+- Git
+- GitHub
 
-🚀 Desenvolvo Landing Pages modernas, rápidas e responsivas para empresas.
+## 📂 Featured Projects
+- 🔧 SP Hidráulicos Landing Page
+- 🎮 Overwatch Landing Page
+- 🌐 Portfolio Website
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-🛠 Tecnologias
-
-HTML • CSS • JavaScript • Git • GitHub
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📂 Projetos em destaque
-
-🔴 SP Hidráulicos
-🟠 Landing Page Overwatch
-🔵 Portfolio (em desenvolvimento)
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📊 GitHub Stats
-
-(Estatísticas)
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-📫 Contato
-
-📧 xphilipsilva@gmail.com
-🌎 Cianorte - Paraná, Brasil
+## 📫 Contact
+- 📧 Email: xphilipsilva@gmail.com
+- 💼 GitHub: github.com/xF1lps
+- 💼 LinkedIn: Coming soon
